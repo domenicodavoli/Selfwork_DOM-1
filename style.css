@@ -1,0 +1,41 @@
+p {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  margin: 50px;
+}
+
+.pWrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.buttonWrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+button {
+    padding: 20px 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2rem;
+    border-radius: 20px;
+    background-color: white;
+}
+
+button:hover {
+    color: white;
+    background-color: black;
+}
+
+.boldText {
+    font-weight: bold;
+}
+
+.toggleText {
+    display: none;
+}
